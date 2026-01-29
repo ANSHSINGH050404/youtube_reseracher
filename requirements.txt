@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+youtube-transcript-api>=0.6.0
+google-genai
+chromadb
+pydantic
+python-dotenv
+langchain
+langchain-google-genai
+langchain-community
